@@ -16,7 +16,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 # ID tiện ích sau khi đăng lên kho Chrome. Điền một lần ở đây rồi cất lên GitHub.
-$DefaultExtensionId = "DIEN_ID_TIEN_ICH_VAO_DAY"
+$DefaultExtensionId = "clocaojkmekilgjnhggnkmanjomplgge"
 if (-not $ExtensionId) { $ExtensionId = $DefaultExtensionId }
 
 if ($ExtensionId -notmatch '^[a-p]{32}$') {
